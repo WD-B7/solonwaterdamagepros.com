@@ -1,0 +1,20 @@
+{
+ "name": "Solon Water Damage Pros",
+ "short_name": "Solon Water Pros",
+ "display": "browser",
+ "start_url": "/",
+ "theme_color": "#0B1F4B",
+ "background_color": "#F2FCFD",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
